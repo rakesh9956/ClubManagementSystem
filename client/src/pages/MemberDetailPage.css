@@ -1,0 +1,30 @@
+.header-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.detail-grid h3 {
+  margin: 0 0 0.75rem;
+  color: #334e68;
+}
+
+.detail-grid p {
+  margin: 0 0 0.45rem;
+  color: #486581;
+}
+
+.detail-grid .full-width {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}

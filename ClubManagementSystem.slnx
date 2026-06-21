@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ClubManagementSystem.API/ClubManagementSystem.API.csproj" />
+    <Project Path="src/ClubManagementSystem.Application/ClubManagementSystem.Application.csproj" />
+    <Project Path="src/ClubManagementSystem.Domain/ClubManagementSystem.Domain.csproj" />
+    <Project Path="src/ClubManagementSystem.Infrastructure/ClubManagementSystem.Infrastructure.csproj" />
+  </Folder>
+</Solution>
